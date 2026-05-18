@@ -8,5 +8,6 @@ public class Main {
 //        Print Z with *
         System.out.println("*****\n   *\n  *\n *\n*\n*****");
 
+
     }
 }
